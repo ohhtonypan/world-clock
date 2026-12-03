@@ -1,0 +1,10 @@
+# 把这个文件改名为 cities.txt，放在 WorldClock.exe 旁边即可生效（无需重新编译）。
+# 格式：城市名 | Windows 时区 ID
+# 第一行是默认显示的城市；以 # 开头的行是注释，会被忽略。
+#
+# 想改回程序内置的 21 个城市，删掉 cities.txt 即可。
+
+东京 | Tokyo Standard Time
+伦敦 | GMT Standard Time
+纽约 | Eastern Standard Time
+洛杉矶 | Pacific Standard Time

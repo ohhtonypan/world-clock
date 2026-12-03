@@ -1,0 +1,12 @@
+# 构建产物
+dist/
+bin/
+obj/
+
+# 用户/IDE 文件
+*.user
+.vs/
+
+# 系统文件
+Thumbs.db
+desktop.ini
